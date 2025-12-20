@@ -1,7 +1,8 @@
 import React from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import { router } from "expo-router";
 
-export default function HomeScreen() {
+export default function HomeScreen({}) {
   return (
     <View style={styles.container}>
       
@@ -9,7 +10,7 @@ export default function HomeScreen() {
 
       <View style={styles.buttonsRow}>
         
-        <TouchableOpacity style={styles.button}>
+        <TouchableOpacity style={styles.button} onPress={()=> router.push("/screens/RegisterScreen")}>
           <Text style={styles.buttonText}>S'inscrire</Text>
         </TouchableOpacity>
 
